@@ -1,0 +1,66 @@
+{
+    "driver_documents": [
+        "id",
+        "driver_id",
+        "doc_type",
+        "doc_url",
+        "status",
+        "created_at"
+    ],
+    "drivers": [
+        "id",
+        "phone",
+        "name",
+        "email",
+        "auth_token",
+        "vehicle_type",
+        "vehicle_number",
+        "status",
+        "current_lat",
+        "current_lng",
+        "created_at",
+        "profile_photo"
+    ],
+    "ride_drivers": [
+        "id",
+        "ride_id",
+        "driver_id",
+        "status",
+        "created_at"
+    ],
+    "ride_targets": [
+        "id",
+        "ride_id",
+        "driver_id",
+        "priority",
+        "status",
+        "notified_at",
+        "created_at",
+        "updated_at"
+    ],
+    "rides": [
+        "id",
+        "user_id",
+        "driver_id",
+        "pickup_lat",
+        "pickup_lng",
+        "pickup_address",
+        "drop_lat",
+        "drop_lng",
+        "drop_address",
+        "vehicle_type",
+        "status",
+        "otp",
+        "fare",
+        "distance",
+        "created_at",
+        "completed_at"
+    ],
+    "users": [
+        "id",
+        "name",
+        "phone",
+        "ride_otp",
+        "created_at"
+    ]
+}
